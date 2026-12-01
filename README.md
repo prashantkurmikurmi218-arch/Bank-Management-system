@@ -30,6 +30,18 @@ The Bank Management System is a desktop application that allows users to manage 
 ### Signup Page 3
 ![Signup Page 3](signup3.png)
 
+### 5. Transaction Page
+![Transaction Page](transactions.png)
+
+### 6. Deposit Page
+![Deposit Page](deposit.png)
+
+### 7. Withdraw Page
+![Withdraw Page](withdraw.png)
+
+### 8. Balance Enquiry Page
+![Balance Enquiry](balanceenquiry.png)
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Java
