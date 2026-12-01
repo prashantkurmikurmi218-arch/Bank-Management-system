@@ -8,7 +8,7 @@ public class Conn {
     Statement s;
     public Conn() {
         try {
-            c = DriverManager.getConnection("jdbc:mysql:///bankmanagementsystem", "root", "prashant@2005");
+            c = DriverManager.getConnection("jdbc:mysql:///bankmanagementsystem", "root", "prashant");
             s = c.createStatement();
         } catch (Exception e) {
             System.out.println(e);
