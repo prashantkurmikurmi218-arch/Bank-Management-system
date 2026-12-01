@@ -16,6 +16,10 @@ The Bank Management System is a desktop application that allows users to manage 
 - PIN Change
 - Transaction Management
 - User-friendly GUI
+- ## Screenshots
+
+### Login Page
+![Login Page](login.png)
 
 ## 🛠️ Technologies Used
 
